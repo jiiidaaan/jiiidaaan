@@ -39,6 +39,16 @@
 
 ## 🚀 Featured Projects
 
+### 🛍️ [Kaizen Clothing Pop-Up – Retail Analytics Dashboard](https://github.com/jiiidaaan/Kaizen-Clothing-Pop-Up.git)
+> Exploratory data analysis and an interactive dashboard for a pop-up clothing retailer, consolidating 300k+ transactions across 220 events to uncover what actually drives profit, seasonality, and event performance.
+
+- Consolidated and cleaned 7 raw data sources (sales, events, stock, staff, discounts) into event- and transaction-level metrics
+- Built a 5-metric KPI dashboard (revenue, revenue/event-day, avg order value, sell-through rate, event count) with sparklines and interactive Plotly charts
+- Surfaced findings like a ~18% event-cadence decline in 2028 and that second-day events add cost without a meaningful revenue lift
+- Deployed as a live static site on Render
+- 🔗 [Live Demo](https://kaizen-clothing-pop-up.onrender.com)
+- **Tech:** Python · pandas · NumPy · Plotly · pytest · Render
+
 ### 🔢 [MNIST Handwritten Digit Classifier](https://github.com/jiiidaaan/MNIST-Project.git)
 > Neural network built from scratch to classify handwritten digits with ~97% test accuracy
 
@@ -61,16 +71,6 @@ Focused on designing and managing the database.
 - Wrote documentations for the design process of the database so the back-end team can implement it with ease. 
 - Supported dashboard data outputs
   
-
-### 🛍️ [Kaizen Clothing Pop-Up – Retail Analytics Dashboard](https://github.com/jiiidaaan/Kaizen-Clothing-Pop-Up.git)
-> Exploratory data analysis and an interactive dashboard for a pop-up clothing retailer, consolidating 300k+ transactions across 220 events to uncover what actually drives profit, seasonality, and event performance.
-
-- Consolidated and cleaned 7 raw data sources (sales, events, stock, staff, discounts) into event- and transaction-level metrics
-- Built a 5-metric KPI dashboard (revenue, revenue/event-day, avg order value, sell-through rate, event count) with sparklines and interactive Plotly charts
-- Surfaced findings like a ~18% event-cadence decline in 2028 and that second-day events add cost without a meaningful revenue lift
-- Deployed as a live static site on Render
-- 🔗 [Live Demo](https://kaizen-clothing-pop-up.onrender.com)
-- **Tech:** Python · pandas · NumPy · Plotly · pytest · Render
 
 ---
 
