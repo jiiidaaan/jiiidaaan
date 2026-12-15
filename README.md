@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Jayden</h1>
-<h3 align="center">Aspiring Data Scientist & Data Analyst</h3>
+<h3 align="center">Data Analyst & Data Scientist · BSc Data Science, University of Exeter</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/khai-yuan-kam-0a963a271/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B9zVytE97SEqyaHMzRlzZsw%3D%3D">
@@ -14,10 +14,10 @@
 
 ## 👨‍💻 About Me
 
-- 🧑🏻‍🎓Student at University of Exeter doing BSc Data Science
-- 🧑🏻‍⚕️Interested in healthcare related Data Science
-- 🧑🏻‍💻Project fanatic 
-- 📷Photographer hobbyist 
+- 🧑🏻‍🎓 BSc Data Science student at the University of Exeter
+- 📦 Interested in applying data to supply chain and healthcare problems
+- 🧑🏻‍💻 I like building things end to end, from raw data to a tool someone can use
+- 📷 Hobbyist photographer
 
 ---
 
@@ -25,78 +25,84 @@
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-  <img src="https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 </p>
 
 ---
 
-## 🚀 Featured Projects
+<!--
+  PROJECT ENTRY TEMPLATE: copy into a section below.
 
-### 🛍️ [Kaizen Clothing Pop-Up – Retail Analytics Dashboard](https://github.com/jiiidaaan/Kaizen-Clothing-Pop-Up.git)
+### <emoji> [Project Name – Short Description](https://github.com/jiiidaaan/REPO)
+> One or two sentences: the problem, the data, and what came out of it.
+
+- What you did (cleaning, modelling, building)
+- The key finding or result, with a number if you have one
+- 🔗 [Live Demo](URL)
+- **Tech:** Python · pandas · ...
+-->
+
+## 📊 Analytics
+
+### 📦 [Priced Too Close to Cost – Supply Chain Margin Analysis](https://github.com/jiiidaaan/Supply-Chain-Margin-Analysis)
+> Exploratory margin analysis of 20,000 sales orders for a distributor selling 200 products from 100 suppliers. Traced every loss-making order to one cause: 42 products priced too close to their unit cost for a standard discount to stay profitable.
+
+- Cleaned and validated 5 tables, logging every cleaning decision with its reason
+- Built metric trees to root-cause each pattern, backing every node with a check script, and used Shapley splits to attribute margin gaps to their drivers
+- Found that the 42 low-markup products earn a 3.6% margin (vs 43.2% for the rest) and account for all 1,346 loss-making orders, because prices pass through only about half of any difference in cost
+- Tested findings against noise with permutation tests, regression and z-scores
+- Wrote prioritised recommendations and a separate [stakeholder report](https://github.com/jiiidaaan/Supply-Chain-Margin-Analysis/blob/main/analysis/findings.pdf)
+- **Tech:** Python · pandas · NumPy · matplotlib
+
+### 🛍️ [Kaizen Clothing Pop-Up – Retail Analytics Dashboard](https://github.com/jiiidaaan/Kaizen-Clothing-Pop-Up)
 > Exploratory data analysis and an interactive dashboard for a pop-up clothing retailer, consolidating 300k+ transactions across 220 events to uncover what actually drives profit, seasonality, and event performance.
 
 - Consolidated and cleaned 7 raw data sources (sales, events, stock, staff, discounts) into event- and transaction-level metrics
 - Built a 5-metric KPI dashboard (revenue, revenue/event-day, avg order value, sell-through rate, event count) with sparklines and interactive Plotly charts
 - Surfaced findings like a ~18% event-cadence decline in 2028 and that two-day events add cost without a meaningful revenue lift
-- Deployed as a live static site on Render
 - 🔗 [Live Demo](https://kaizen-clothing-pop-up.onrender.com)
 - **Tech:** Python · pandas · NumPy · Plotly · pytest · Render
 
-### 🍃 [Campus Carbon Challenge – Carbon Tracking & Gamified Sustainability System](https://github.com/Pure1359/DeepCurrent-Project.git)
-> Collaborated in a team to develop a full-stack web application that helps users understand and reduce their carbon footprint through a gamified challenge system. The platform combines carbon emissions modelling, user interaction, and data visualisation to encourage sustianable behaviour. 
+---
 
-```
-👥 Role: Data lead
-Focused on designing and managing the database.
-```
+## 🧱 Software & Full-Stack
 
-### 🧮 My Contributions
-- Developed the CO₂e calculation for energy category using UK government conversion factors
-- Wrote documentations for the design process of the database so the back-end team can implement it with ease. 
-- Supported dashboard data outputs
-  
+### 🍃 [Campus Carbon Challenge – Carbon Tracking & Gamified Sustainability System](https://github.com/Pure1359/DeepCurrent-Project)
+> Team project: a full-stack web app that helps users understand and reduce their carbon footprint through a gamified challenge system, combining carbon emissions modelling, user interaction and data visualisation.
 
-### 🔢 [MNIST Handwritten Digit Classifier](https://github.com/jiiidaaan/MNIST-Project.git)
-> Neural network built from scratch to classify handwritten digits with ~97% test accuracy
-
-- Built multi-layer neural network using TensorFlow/Keras
-- Implemented full preprocessing pipeline — normalisation, flattening, one-hot encoding
-- Applied Dropout & Early Stopping to prevent overfitting
-- Evaluated with confusion matrix, precision, recall & F1 score
-- **Tech:** Python · TensorFlow · Keras · NumPy · Matplotlib · Scikit-learn
+- **Role:** Data lead, responsible for designing and managing the database
+- Developed the CO₂e calculation for the energy category using UK government conversion factors
+- Documented the database design so the back-end team could implement it directly
+- Supported the dashboard's data outputs
+- **Tech:** Flask · MySQL · pytest
 
 ---
 
+<!--
+## 🤖 Machine Learning
 
-## 🌱 Currently Learning
-
-- 🐳 Deploying ML models with **Docker**
-- ☁️ Cloud deployment with **AWS / GCP**
-- 🔁 **CI/CD** pipelines with GitHub Actions
+(add entries here)
 
 ---
+-->
+
+<!--
+## 🎯 Passion Projects
+
+(add entries here)
+
+---
+-->
 
 <p align="center">
   <i>⭐ Star my repos if you find them useful!</i>
-
-<!--
-**jiiidaaan/jiiidaaan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</p>
