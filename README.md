@@ -63,14 +63,15 @@
 - Wrote prioritised recommendations and a separate [stakeholder report](https://github.com/jiiidaaan/Supply-Chain-Margin-Analysis/blob/main/analysis/findings.pdf)
 - **Tech:** Python · pandas · NumPy · matplotlib
 
-### 🛍️ [Kaizen Clothing Pop-Up – Retail Analytics Dashboard](https://github.com/jiiidaaan/Kaizen-Clothing-Pop-Up)
-> Exploratory data analysis and an interactive dashboard for a pop-up clothing retailer, consolidating 300k+ transactions across 220 events to uncover what actually drives profit, seasonality, and event performance.
+### 🛍️ [Kaizen Clothing – Pop-Up Retail Analyst Case Study](https://github.com/jiiidaaan/Kaizen-Clothing-Pop-Up)
+> Two analyst briefs for a pop-up clothing brand in Brunei, worked on 500k messy point-of-sale lines across 220 events: how the event calendar performs, and whether discount codes earn back the margin they give away. The dataset is fictional, generated to practise a full analysis end to end.
 
-- Consolidated and cleaned 7 raw data sources (sales, events, stock, staff, discounts) into event- and transaction-level metrics
-- Built a 5-metric KPI dashboard (revenue, revenue/event-day, avg order value, sell-through rate, event count) with sparklines and interactive Plotly charts
-- Surfaced findings like a ~18% event-cadence decline in 2028 and that two-day events add cost without a meaningful revenue lift
+- **Event cadence:** found that revenue fell 21% in 2027 while event count rose, so the decline was in revenue per event; two-day events earn about the same as one-day events, halving revenue per event-day
+- **Discounts:** showed that codes gave away $1.45M of gross profit with no lift in units sold, and that 92.5% of discount dollars went on sales outside each code's own terms, a till problem rather than individual staff
+- Cleaned deliberately messy POS data (missing timestamps, duplicate rows, conflicting code definitions, Transaction IDs that don't group real baskets), logging every fix
+- Built and deployed an interactive KPI dashboard with a pytest suite, and wrote a [stakeholder report](https://github.com/jiiidaaan/Kaizen-Clothing-Pop-Up/blob/main/analysis/findings.pdf)
 - 🔗 [Live Demo](https://kaizen-clothing-pop-up.onrender.com)
-- **Tech:** Python · pandas · NumPy · Plotly · pytest · Render
+- **Tech:** Python · pandas · NumPy · Plotly · SQL · Excel · pytest · Render
 
 ---
 
