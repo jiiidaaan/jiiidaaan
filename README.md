@@ -78,7 +78,7 @@
 ## 🧱 Software & Full-Stack
 
 ### 🍃 [Campus Carbon Challenge – Carbon Tracking & Gamified Sustainability System](https://github.com/Pure1359/DeepCurrent-Project)
-> Team project: a full-stack web app that helps users understand and reduce their carbon footprint through a gamified challenge system, combining carbon emissions modelling, user interaction and data visualisation.
+> University of Exeter team coursework for a degree module: a full-stack web app that helps users understand and reduce their carbon footprint through a gamified challenge system, combining carbon emissions modelling, user interaction and data visualisation.
 
 - **Role:** Data lead, responsible for designing and managing the database
 - Developed the CO₂e calculation for the energy category using UK government conversion factors
