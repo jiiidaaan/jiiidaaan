@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Jayden</h1>
-<h3 align="center">Domain Specialist Analyst · BSc Data Science, University of Exeter</h3>
+<h3 align="center">Domain Analyst · BSc Data Science, University of Exeter</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/khai-yuan-kam-0a963a271/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B9zVytE97SEqyaHMzRlzZsw%3D%3D">
