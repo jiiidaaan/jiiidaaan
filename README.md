@@ -61,7 +61,9 @@
 - Found that the 42 low-markup products earn a 3.6% margin (vs 43.2% for the rest) and account for all 1,346 loss-making orders, because prices pass through only about half of any difference in cost
 - Tested findings against noise with permutation tests, regression and z-scores
 - Wrote prioritised recommendations and a separate [stakeholder report](https://github.com/jiiidaaan/Supply-Chain-Margin-Analysis/blob/main/analysis/findings.pdf)
-- **Tech:** Python · pandas · NumPy · matplotlib
+- Built a separate [executive dashboard](https://github.com/jiiidaaan/Supply-Chain-Margin-Analysis#dashboard) tracking six supply chain health metrics against illustrative monthly targets, with filterable detail pages for sales & margin, orders & shipping, and suppliers
+- 🔗 [Live Demo](https://dashboard-olive-omega-13.vercel.app)
+- **Tech:** Python · pandas · NumPy · matplotlib · React · TypeScript · shadcn/ui · Recharts
 
 ### 🛍️ [Kaizen Clothing – Pop-Up Retail Analyst Case Study](https://github.com/jiiidaaan/Kaizen-Clothing-Pop-Up)
 > Two analyst briefs for a pop-up clothing brand in Brunei, worked on 500k messy point-of-sale lines across 220 events: how the event calendar performs, and whether discount codes earn back the margin they give away. The dataset is fictional, generated to practise a full analysis end to end.
