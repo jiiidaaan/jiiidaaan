@@ -14,9 +14,10 @@
 
 ## 👨‍💻 About Me
 
-- 🧑🏻‍🎓 BSc Data Science student at the University of Exeter
-- 📦 Interested in applying data to supply chain and healthcare problems
-- 🧑🏻‍💻 I like building things end to end, from raw data to a tool someone can use
+- 🧑🏻‍🎓 Final-year BSc Data Science student at the University of Exeter
+- 📊 Interested in solving problems using data, in any domain
+- 🤖 Interested in implementing AI as a tool for analysis: I build my own agent skills for cleaning data, exploring it and tracing problems to their root cause
+- 🧑🏻‍💻 For fun, I build things end to end, from raw data to a tool someone can use
 - 📷 Hobbyist photographer
 
 ---
@@ -46,6 +47,8 @@
 </p>
 
 ---
+
+# 🚀 Projects
 
 <!--
   PROJECT ENTRY TEMPLATE: copy into a section below.
